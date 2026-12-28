@@ -1,10 +1,22 @@
-# <picture><source media="(max-width: 500px)" srcset="assets/profile/liliia-risina-mobile.svg" width="346"><img src="assets/profile/liliia-risina.svg" width="446" alt="Liliia Risina · Junior Full-Stack-Entwicklerin"></picture>
+<p align="right">
+  <picture>
+    <source media="(max-width: 1099px)" srcset="assets/profile/liliia-risina-mobile.svg" width="100%">
+    <img align="left" src="assets/profile/liliia-risina.svg" width="446" alt="Liliia Risina · Junior Full-Stack-Entwicklerin">
+  </picture>
+  <strong>Kontakt</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/liliiarisina/">LinkedIn&nbsp;↗</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:liliia.risina@gmail.com">E-Mail&nbsp;↗</a>
+  <br clear="all">
+</p>
 
-Im Juli 2025 habe ich mein Full-Stack-Zertifikat erworben. Seitdem vertiefe ich meine Programmierkenntnisse mit Unterstützung eines erfahrenen Entwicklungsteams.
+<p>
+  <picture>
+    <source media="(max-width: 959px)" srcset="assets/profile/focus-mobile.svg" width="100%">
+    <img src="assets/profile/focus.svg" width="574" alt="KI-gestützte Softwareentwicklung · Webanwendungen · Technische Umsetzung">
+  </picture>
+</p>
 
-**Projektsteuerung** · Ich übersetze Anfragen in konkrete Anforderungen, plane die Umsetzung und koordiniere Tests, Deployment und Übergabe.
+Ich arbeite in einem IT-Unternehmen und sammle praktische Erfahrung in der Entwicklung von Webanwendungen.
 
-**Arbeit mit KI** · Einen großen Teil des Codes lasse ich von KI erstellen. Ich formuliere die Aufgaben, teste die Ergebnisse und lege fest, was korrigiert werden muss.
+KI ist ein fester Bestandteil meines Arbeitsalltags. Ich plane die technische Umsetzung, prüfe die Ergebnisse und kümmere mich um Tests, Fehlerbehebung und Deployment. Dabei vertiefe ich meine technischen Kenntnisse.
 
 <p>
   <picture>
@@ -60,4 +72,4 @@ Die API erstellt diese Grafiken aus öffentlichen GitHub-Daten. Sie prüft Benut
 
 ---
 
-**Kontakt** &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/liliiarisina/) &nbsp; · &nbsp; [E-Mail ↗](mailto:liliia.risina@gmail.com)
+<img src="assets/profile/signature.svg" width="100%" alt="Ich freue mich auf den Austausch. · LR">

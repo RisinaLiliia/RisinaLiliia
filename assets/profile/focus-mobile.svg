@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="42" role="img" aria-labelledby="title">
+  <title id="title">KI-gestützte Softwareentwicklung · Webanwendungen · Technische Umsetzung</title>
+  <style>
+    text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      font-size: min(14px, 4.55vw);
+      font-style: italic;
+      fill: #783f4a;
+    }
+    @media (prefers-color-scheme: dark) {
+      text {fill: #eac1bf}
+    }
+  </style>
+  <text x="0" y="15">KI-gestützte Softwareentwicklung ·</text>
+  <text x="0" y="36">Webanwendungen · Technische Umsetzung</text>
+</svg>
