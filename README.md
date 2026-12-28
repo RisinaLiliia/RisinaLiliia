@@ -56,7 +56,7 @@ Die API erstellt diese Grafiken aus öffentlichen GitHub-Daten. Sie prüft Benut
   </picture>
 </p>
 
-<sub>Stand vom <!-- cards-date -->28.12.2026 · Node.js und Express · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode ↗</a></sub>
+<sub>Stand <!-- cards-date -->28.12.2026 · Node.js und Express · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode&nbsp;↗</a></sub>
 
 ---
 
