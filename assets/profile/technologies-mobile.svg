@@ -2,7 +2,12 @@
   <title id="tech">Technologien aus meinen Projekten</title>
   <style>
     text {font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill:#1f2328}
-    svg {font-size:15px}
+    svg {font-size:16.5px}
+    @media (min-width:306px) {svg {font-size:15px}}
+    @media (min-width:337px) {svg {font-size:14px}}
+    @media (min-width:361px) {svg {font-size:13px}}
+    @media (min-width:388px) {svg {font-size:12px}}
+    @media (min-width:421px) {svg {font-size:10.9px}}
     .category {font-weight:600; fill:#783f4a}
     .symbol {fill:none; stroke:#783f4a; stroke-width:1.55; stroke-linejoin:round; stroke-linecap:round}
     .rule {stroke:#d1d9e0; fill:none}

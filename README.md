@@ -23,8 +23,8 @@ KI ist ein fester Bestandteil meines Arbeitsalltags. Ich plane die technische Um
 
 <p>
   <picture>
-    <source media="(max-width: 760px)" srcset="assets/profile/technologies-mobile.svg" width="460">
-    <img src="assets/profile/technologies.svg" width="100%" alt="TypeScript, React, Next.js, Angular, Node.js, NestJS, Python, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Linux, SSH, Nginx und Docker Compose.">
+    <source media="(max-width: 760px)" srcset="assets/profile/technologies-mobile.svg?v=cf8654cad494" width="460">
+    <img src="assets/profile/technologies.svg?v=8f056a70ece0" width="100%" alt="TypeScript, React, Next.js, Angular, Node.js, NestJS, Python, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Linux, SSH, Nginx und Docker Compose.">
   </picture><br><br>
 </p>
 
