@@ -17,13 +17,15 @@
 
 Ich arbeite in einem IT-Unternehmen und sammle praktische Erfahrung in der Entwicklung von Webanwendungen.
 
-KI ist ein fester Bestandteil meines Arbeitsalltags. Ich plane die technische Umsetzung, prüfe die Ergebnisse und kümmere mich um Tests, Fehlerbehebung und Deployment. Dabei vertiefe ich meine technischen Kenntnisse.
+KI ist ein fester Bestandteil meines Arbeitsalltags. Ich plane die technische Umsetzung, prüfe die Ergebnisse und kümmere mich um Tests, Fehlerbehebung und Deployment. Dabei vertiefe ich meine technischen Kenntnisse.<br><br>
+
+### Technologien aus meinen Projekten
 
 <p>
   <picture>
-    <source media="(max-width: 760px)" srcset="assets/profile/stack-mobile.svg" width="460">
-    <img src="assets/profile/stack.svg" width="100%" alt="Technologien aus meinen Projekten – TypeScript, React, Next.js, Angular, Node.js, NestJS, Python, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Linux, SSH, Nginx und Docker Compose.">
-  </picture>
+    <source media="(max-width: 760px)" srcset="assets/profile/stack-mobile.svg?v=2" width="460">
+    <img src="assets/profile/stack.svg?v=2" width="100%" alt="TypeScript, React, Next.js, Angular, Node.js, NestJS, Python, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Linux, SSH, Nginx und Docker Compose.">
+  </picture><br><br>
 </p>
 
 <picture>
@@ -56,6 +58,8 @@ flowchart LR
 TypeScript und OpenAPI für die Schnittstellen, Vitest und Testing Library für Komponenten, Playwright für Tests im Browser.
 
 </details>
+
+<br clear="all">
 
 ### GitHub Stats API
 
