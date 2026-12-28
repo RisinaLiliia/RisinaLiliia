@@ -7,5 +7,5 @@
   </style>
   <text x="1" y="18" fill="currentColor" textLength="68" lengthAdjust="spacingAndGlyphs">Live-Demo</text>
   <path d="M75 16L82 9M75.5 9H82V15.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
-  <path d="M0 21.5H84" stroke="currentColor" stroke-opacity=".42"/>
+  <path d="M0 21.5H84" stroke="currentColor" stroke-width=".8" stroke-opacity=".34"/>
 </svg>

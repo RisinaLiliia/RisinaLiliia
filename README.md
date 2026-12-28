@@ -38,9 +38,9 @@ KI ist ein fester Bestandteil meines Arbeitsalltags. Ich plane die technische Um
 Ein Marktplatz für lokale Dienstleistungen. Ich plane und teste den Weg von der Anfrage über Angebotsvergleich und Chat bis zum Vertrag.
 
 <p>
-  <a href="https://frontend-de-ci-zhen.vercel.app/"><img src="assets/profile/link-live-demo.svg" alt="Live-Demo ↗" width="84" align="top"></a>&emsp;
-  <a href="https://github.com/RisinaLiliia/frontend-De-ciZhen"><img src="assets/profile/link-frontend.svg" alt="Frontend" width="59" align="top"></a>&emsp;
-  <a href="https://github.com/RisinaLiliia/Backend-De-ciZhen"><img src="assets/profile/link-backend.svg" alt="Backend" width="55" align="top"></a><br>
+  <a href="https://frontend-de-ci-zhen.vercel.app/"><img src="assets/profile/link-live-demo.svg?v=2" alt="Live-Demo ↗" width="84" align="top"></a>&emsp;
+  <a href="https://github.com/RisinaLiliia/frontend-De-ciZhen"><img src="assets/profile/link-frontend.svg?v=2" alt="Frontend" width="59" align="top"></a>&emsp;
+  <a href="https://github.com/RisinaLiliia/Backend-De-ciZhen"><img src="assets/profile/link-backend.svg?v=2" alt="Backend" width="55" align="top"></a><br>
   <sub>Vorschau der neuen Startseite · In Entwicklung</sub>
 </p>
 
@@ -76,6 +76,4 @@ GitHub Actions aktualisiert beide Grafiken täglich. Meine API berechnet die Spr
   </picture>
 </p>
 
----
-
-<img src="assets/profile/signature.svg" width="100%" alt="Ich freue mich auf den Austausch. · LR">
+<img src="assets/profile/signature.svg?v=2" width="100%" alt="Ich freue mich auf den Austausch. · LR">
