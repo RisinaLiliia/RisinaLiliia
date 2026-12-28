@@ -1,6 +1,7 @@
 import { once } from "node:events";
 import { readFile, writeFile } from "node:fs/promises";
 import app from "../src/app.js";
+import { versionCard } from "./card-version.js";
 
 const root = new URL("../", import.meta.url);
 const readme = new URL("README.md", root);
@@ -22,9 +23,10 @@ try {
   }));
 
   // Only replace the snapshots once both requests have succeeded.
-  const profile = await readFile(readme, "utf8");
+  let profile = await readFile(readme, "utf8");
   if (!stamp.test(profile)) throw new Error("Datumsmarkierung fehlt in README.md");
   for (const { route, svg } of cards) {
+    profile = versionCard(profile, route, svg);
     await writeFile(new URL(`assets/profile/${route}.svg`, root), svg + "\n");
   }
   const date = new Intl.DateTimeFormat("de-DE", {
