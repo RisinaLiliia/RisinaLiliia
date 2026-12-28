@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="372"
   viewBox="0 0 600 372" role="img" aria-label="Meistverwendete Sprachen">
   <style>
-    text { font: 22px -apple-system, "Segoe UI", Arial, sans-serif; fill: #4f4c4a; }
+    text { font: 23px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; fill: #1f2328; }
     .card { fill: #fff; }
-    .card, .rule { stroke: #e5e0dc; stroke-width: 1.5; }
-    .title { font: 33px Georgia, "Times New Roman", serif; fill: #242323; }
-    .value, .percent { fill: #73434a; font-variant-numeric: tabular-nums; }
-    .value { font-size: 46px; }
+    .card, .rule { stroke: #d1d9e0; stroke-width: 1.5; }
+    .title { font-size: 27px; font-weight: 600; }
+    .value, .percent { fill: #783f4a; font-variant-numeric: tabular-nums; }
+    .value { font-size: 40px; font-weight: 600; }
     @media (prefers-color-scheme: dark) {
-      text { fill: #d1ccc7; }
-      .card { fill: #171819; }
-      .card, .rule { stroke: #443e3d; }
-      .title { fill: #f2ede8; }
-      .value, .percent { fill: #e2bfc1; }
+      text { fill: #f0f6fc; }
+      .card { fill: #0d1117; }
+      .card, .rule { stroke: #3d444d; }
+      .value, .percent { fill: #eac1bf; }
     }
   </style>
   <rect x="1" y="1" width="598" height="370" rx="14" class="card"/>

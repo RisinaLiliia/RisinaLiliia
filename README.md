@@ -1,32 +1,28 @@
-<p align="right">
-  <img align="left" src="assets/profile/monogram.svg" width="46" alt="">
-  <a href="https://www.linkedin.com/in/liliiarisina/">LinkedIn</a> &nbsp; &nbsp;
-  <a href="mailto:liliia.risina@gmail.com">E-Mail</a>
+# <picture><source media="(max-width: 500px)" srcset="assets/profile/liliia-risina-mobile.svg" width="346"><img src="assets/profile/liliia-risina.svg" width="446" alt="Liliia Risina · Junior Full-Stack-Entwicklerin"></picture>
+
+Im Juli 2025 habe ich mein Full-Stack-Zertifikat erworben. Seitdem vertiefe ich meine Programmierkenntnisse mit Unterstützung eines erfahrenen Entwicklungsteams.
+
+**Projektsteuerung** · Ich übersetze Anfragen in konkrete Anforderungen, plane die Umsetzung und koordiniere Tests, Deployment und Übergabe.
+
+**Arbeit mit KI** · Einen großen Teil des Codes lasse ich von KI erstellen. Ich formuliere die Aufgaben, teste die Ergebnisse und lege fest, was korrigiert werden muss.
+
+<p>
+  <picture>
+    <source media="(max-width: 760px)" srcset="assets/profile/stack-mobile.svg" width="460">
+    <img src="assets/profile/stack.svg" width="100%" alt="Technologien aus meinen Projekten – TypeScript, React, Next.js, Angular, Node.js, NestJS, Python, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Linux, SSH, Nginx und Docker Compose.">
+  </picture>
 </p>
-
-# <img src="assets/profile/liliia-risina.svg" width="420" alt="Liliia Risina – Full-Stack-Entwicklerin">
-
-Ich arbeite mit **TypeScript** an Frontend und Backend. Für meinen Marktplatz [De’ciZhen](https://frontend-de-ci-zhen.vercel.app/) gestalte ich die Oberfläche, entwickle die API und teste die Abläufe im Browser.
-
-## Tech Stack
-
-<picture>
-  <source media="(max-width: 760px)" srcset="assets/profile/stack-mobile.svg" width="440">
-  <img src="assets/profile/stack.svg" alt="Frontend mit JavaScript, TypeScript, React, Next.js, Angular, HTML, SCSS und Tailwind CSS. Backend mit Node.js, NestJS, Express, REST API und Socket.IO. Datenbanken MongoDB und Redis. Testing mit Vitest, Testing Library, Playwright und ESLint. Tools und Deployment mit Git, GitHub, Postman, Swagger, Figma, Vercel und Render.">
-</picture>
-
-## Ausgewählte Projekte
 
 <picture>
   <source media="(max-width: 760px)" srcset="assets/profile/decizhen-preview.jpg" width="100%">
-  <img align="right" width="49%" vspace="10" src="assets/profile/decizhen-preview.jpg" alt="De’ciZhen – Neue Startseite mit Dienstleistungssuche und Workspace-Vorschau">
+  <img align="right" width="51%" vspace="9" src="assets/profile/decizhen-preview.jpg" alt="De’ciZhen – Vorschau der neuen Startseite mit Dienstleistungssuche und Angebotsübersicht">
 </picture>
 
 ### De’ciZhen
 
-Wer eine Dienstleistung vor Ort sucht, stellt eine Anfrage, vergleicht Angebote und klärt Fragen im Chat. Den Vertrag schließen beide Seiten direkt auf der Plattform ab.
+Ein Marktplatz für lokale Dienstleistungen. Ich plane und teste den Weg von der Anfrage über Angebotsvergleich und Chat bis zum Vertrag.
 
-**[Live-Demo ↗](https://frontend-de-ci-zhen.vercel.app/)** &nbsp; · &nbsp; [Frontend](https://github.com/RisinaLiliia/frontend-De-ciZhen) &nbsp; · &nbsp; [Backend](https://github.com/RisinaLiliia/Backend-De-ciZhen)
+[Live-Demo ↗](https://frontend-de-ci-zhen.vercel.app/) &nbsp; · &nbsp; [Frontend](https://github.com/RisinaLiliia/frontend-De-ciZhen) &nbsp; · &nbsp; [Backend](https://github.com/RisinaLiliia/Backend-De-ciZhen)
 
 <sub>Vorschau der neuen Startseite · In Entwicklung</sub>
 
@@ -41,29 +37,27 @@ flowchart LR
   API <-->|Sitzungen und Cache| Cache[(Redis)]
 ```
 
-Im Frontend nutze ich TanStack Query und Zustand. Die Schnittstellen dokumentiere ich mit OpenAPI. Komponenten teste ich mit Vitest und Testing Library, komplette Abläufe im Browser mit Playwright.
+TypeScript und OpenAPI für die Schnittstellen, Vitest und Testing Library für Komponenten, Playwright für Tests im Browser.
 
 </details>
 
 ### GitHub Stats API
 
-Meine API erstellt aus öffentlichen GitHub-Daten SVGs und hält sie fünf Minuten im Cache. Sie prüft Benutzernamen, begrenzt parallele Anfragen und meldet, wenn das GitHub-Limit erreicht ist.
+Die API erstellt diese Grafiken aus öffentlichen GitHub-Daten. Sie prüft Benutzernamen, begrenzt parallele Anfragen, meldet erreichte GitHub-Limits und speichert die Ergebnisse fünf Minuten im Cache.
 
 <p align="center">
   <picture>
     <source media="(max-width: 760px)" srcset="assets/profile/stats.svg" width="100%">
-    <img src="assets/profile/stats.svg" width="49%" vspace="3" alt="GitHub-Statistiken von RisinaLiliia">
+    <img src="assets/profile/stats.svg" width="49%" alt="GitHub-Statistiken von RisinaLiliia">
   </picture>
   <picture>
     <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg" width="100%">
-    <img src="assets/profile/top-langs.svg" width="49%" vspace="3" alt="Sprachanteile nach Codeumfang in meinen öffentlichen Repositories">
+    <img src="assets/profile/top-langs.svg" width="49%" alt="Sprachanteile nach Codeumfang in meinen öffentlichen Repositories">
   </picture>
 </p>
 
-<sub>Node.js · Express · Stand <!-- cards-date -->28.12.2026 · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode ↗</a></sub>
+<sub>Stand vom <!-- cards-date -->28.12.2026 · Node.js und Express · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode ↗</a></sub>
 
 ---
 
-*Ich freue mich auf den Austausch über Webentwicklung.*
-
-[E-Mail](mailto:liliia.risina@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/liliiarisina/)
+**Kontakt** &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/liliiarisina/) &nbsp; · &nbsp; [E-Mail ↗](mailto:liliia.risina@gmail.com)
