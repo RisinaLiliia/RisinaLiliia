@@ -80,41 +80,19 @@ export const getTopLangs = async (req, res) => {
 async function buildLanguagesSvg(username, cacheKey) {
   const repos = await getRepos(username);
 
-  const stats = {};
+  const stats = new Map();
 
-  for (const repo of repos) {
-    try {
-      const languages = await getRepoLanguages(
-        username,
-        repo.name
-      );
-
-      for (const [lang, bytes] of Object.entries(languages)) {
-        const value = Number(bytes);
-
-        if (!Number.isFinite(value) || value < 0) {
-          continue;
-        }
-
-        stats[lang] = (stats[lang] || 0) + value;
+  // Nur vollständige Auswertungen veröffentlichen und zwischenspeichern.
+  const data = await Promise.all(repos.map(repo => getRepoLanguages(username, repo.name)));
+  for (const languages of data) {
+    for (const [lang, bytes] of Object.entries(languages)) {
+      if (Number.isFinite(bytes) && bytes > 0) {
+        stats.set(lang, (stats.get(lang) ?? 0) + bytes);
       }
-    } catch (error) {
-      if (error instanceof GitHubRateLimitError) {
-        throw error;
-      }
-
-      console.error(
-        `Failed to load repository language data:`,
-        error?.message || error
-      );
     }
   }
 
-  const sorted = Object.entries(stats)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 6);
-
-  const svg = generateLangsSVG(sorted);
+  const svg = generateLangsSVG([...stats]);
 
   setCache(cacheKey, svg);
 

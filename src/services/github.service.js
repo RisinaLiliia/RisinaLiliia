@@ -1,17 +1,12 @@
-iimport fetch from "node-fetch";
+import fetch from "node-fetch";
 import dotenv from "dotenv";
 
 dotenv.config();
 
 const GH_BASE = "https://api.github.com";
 
-if (!process.env.GH_TOKEN) {
-  console.error("Error: GitHub Token (GH_TOKEN) not found in .env");
-  process.exit(1);
-}
-
 const headers = {
-  Authorization: `Bearer ${process.env.GH_TOKEN}`,
+  ...(process.env.GH_TOKEN ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {}),
   "User-Agent": "Render-GitHub-Stats",
   Accept: "application/vnd.github+json",
   "X-GitHub-Api-Version": "2022-11-28",
@@ -109,24 +104,16 @@ export async function getUser(username) {
 }
 
 export async function getRepos(username) {
-  const res = await githubFetch(
-    `${GH_BASE}/users/${encodeURIComponent(
-      username
-    )}/repos?per_page=100&type=owner`
-  );
-
-  if (!res.ok) {
-    const text = await res.text();
-
-    console.error(
-      `GitHub API Error (getRepos): ${res.status}`,
-      text
+  const repos = [];
+  for (let page = 1; ; page++) {
+    const res = await githubFetch(
+      `${GH_BASE}/users/${encodeURIComponent(username)}/repos?type=owner&per_page=100&page=${page}`
     );
-
-    throw new Error(`GitHub API error: ${res.status}`);
+    if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
+    const batch = await res.json();
+    repos.push(...batch.filter(repo => repo.private === false));
+    if (batch.length < 100) return repos;
   }
-
-  return res.json();
 }
 
 export async function getRepoLanguages(username, repoName) {
@@ -136,16 +123,7 @@ export async function getRepoLanguages(username, repoName) {
     )}/${encodeURIComponent(repoName)}/languages`
   );
 
-  if (!res.ok) {
-    const text = await res.text();
-
-    console.error(
-      `GitHub API Error (getRepoLanguages: ${repoName}): ${res.status}`,
-      text
-    );
-
-    return {};
-  }
+  if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
 
   return res.json();
 }

@@ -1,4 +1,4 @@
-import { palette, svgBaseStyle, svgPadding } from "../shared/svgTheme.js";
+import { cardSize, inset, palette, renderCard } from "../shared/svgTheme.js";
 
 const escapeXml = (value) =>
   String(value)
@@ -19,135 +19,37 @@ const safeNumber = (value) => {
 };
 
 export const generateLangsSVG = (langs) => {
-  const { top, left } = svgPadding;
+  const { width, height } = cardSize;
+  const barWidth = width - 2 * inset;
+  const all = (Array.isArray(langs) ? langs : [])
+    .map(([name, bytes]) => [escapeXml(name), safeNumber(bytes)])
+    .filter(([, bytes]) => bytes > 0)
+    .sort((a, b) => b[1] - a[1]);
+  const sum = entries => entries.reduce((n, [, bytes]) => n + bytes, 0);
+  const total = sum(all);
+  const shown = all.length > 6
+    ? [...all.slice(0, 5), ["Weitere", sum(all.slice(5))]]
+    : all;
 
-  const safeLangs = Array.isArray(langs)
-    ? langs
-        .slice(0, 6)
-        .map(([lang, count]) => [
-          escapeXml(lang),
-          safeNumber(count),
-        ])
-    : [];
+  let offset = inset;
+  const barSegments = shown.map(([, bytes], i) => {
+    const size = barWidth * bytes / total;
+    const x = offset;
+    offset += size;
+    return `<rect x="${x.toFixed(4)}" y="89" width="${size.toFixed(4)}" height="10" fill="${palette[i]}"/>`;
+  }).join("\n  ");
 
-  const total = safeLangs.reduce(
-    (sum, [, count]) => sum + count,
-    0
-  );
+  if (!shown.length) {
+    return renderCard("Meistverwendete Sprachen",
+      `<text x="${width / 2}" y="${height / 2 + 24}" text-anchor="middle">Keine Sprachdaten verfügbar</text>`);
+  }
 
-  const width = 600;
-  const desiredHeight = 340;
-  const dynamicHeight = 200 + safeLangs.length * 40;
+  const rows = shown.map(([lang, bytes], i) => {
+    const y = 144 + i * 39;
+    const percent = (100 * bytes / total).toFixed(2).replace(".", ",");
+    return `<circle cx="${inset + 7}" cy="${y - 7}" r="6.5" fill="${palette[i]}"/>
+  <text x="${inset + 28}" y="${y}">${lang}<tspan x="${width - inset}" text-anchor="end" class="percent">${percent} %</tspan></text>`;
+  }).join("\n  ");
 
-  const height = Math.max(
-    desiredHeight,
-    dynamicHeight
-  );
-
-  const barSegments =
-    total > 0
-      ? safeLangs
-          .map(([, count], i) => {
-            const percent = count / total;
-            const barWidth = percent * 400;
-
-            const offset = safeLangs
-              .slice(0, i)
-              .reduce(
-                (sum, [, previousCount]) =>
-                  sum +
-                  (previousCount / total) * 400,
-                0
-              );
-
-            return `
-              <rect
-                x="${left + offset}"
-                y="${top + 80}"
-                width="${barWidth}"
-                height="14"
-                rx="7"
-                fill="${palette[i % palette.length]}"
-              />
-            `;
-          })
-          .join("")
-      : "";
-
-  const rows =
-    total > 0
-      ? safeLangs
-          .map(([lang, count], i) => {
-            const percent = (
-              (count / total) *
-              100
-            ).toFixed(2);
-
-            return `
-              <circle
-                cx="40"
-                cy="${top + 130 + i * 40}"
-                r="8"
-                fill="${palette[i % palette.length]}"
-              />
-
-              <text
-                x="60"
-                y="${top + 135 + i * 40}"
-                class="label"
-              >${lang} — ${percent}%</text>
-            `;
-          })
-          .join("")
-      : `
-          <text
-            x="${width / 2}"
-            y="${top + 150}"
-            text-anchor="middle"
-            class="label"
-          >
-            Keine Sprachdaten verfügbar
-          </text>
-        `;
-
-  return `
-<svg
-  width="${width}"
-  height="${height}"
-  xmlns="http://www.w3.org/2000/svg"
-  role="img"
-  aria-label="Meistverwendete Sprachen"
->
-  <style>${svgBaseStyle}</style>
-
-  <rect
-    class="card"
-    x="0"
-    y="0"
-    width="${width}"
-    height="${height}"
-  />
-
-  <text
-    x="${width / 2}"
-    y="${top + 30}"
-    text-anchor="middle"
-    class="title"
-  >
-    Meistverwendete Sprachen
-  </text>
-
-  <rect
-    x="${left}"
-    y="${top + 80}"
-    width="400"
-    height="14"
-    rx="7"
-    fill="#e5e7eb"
-  />
-
-  ${barSegments}
-  ${rows}
-</svg>
-`;
+  return renderCard("Meistverwendete Sprachen", `${barSegments}\n  ${rows}`);
 };

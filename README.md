@@ -59,7 +59,7 @@ TypeScript und OpenAPI für die Schnittstellen, Vitest und Testing Library für 
 
 ### GitHub Stats API
 
-Die API erstellt diese Grafiken aus öffentlichen GitHub-Daten. Sie prüft Benutzernamen, begrenzt parallele Anfragen, meldet erreichte GitHub-Limits und speichert die Ergebnisse fünf Minuten im Cache.
+GitHub Actions aktualisiert beide Grafiken täglich. Meine API berechnet die Sprachanteile für meine öffentlichen Repositories anhand der Codegröße in Bytes.
 
 <p>
   <picture>

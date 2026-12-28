@@ -2,9 +2,11 @@
   "name": "risinaliliia",
   "type": "module",
   "version": "1.0.0",
-  "description": "### Junior Full-Stack-Entwicklerin • JavaScript • React • Next.js • TypeScript • Node.js • Angular",
+  "description": "GitHub-Profil von Liliia Risina und API für SVG-Statistiken",
   "main": "src/server.js",
   "scripts": {
+    "test": "node --test",
+    "profile:cards": "node scripts/profile-cards.js",
     "start": "node src/server.js",
     "dev": "nodemon src/server.js"
   },
