@@ -5,13 +5,13 @@ import { generateStatsSVG } from "../src/components/statsSvg.js";
 
 test("Die Profilkarte behält alle fünf Kennzahlen in ihrer Reihenfolge", () => {
   const svg = generateStatsSVG("Test", {
-    repoCount: 41, stars: 7, forks: 0, followers: 12, following: 2,
+    repoCount: 41, stars: 7, forks: 0, commits: 1234, pullRequests: 27,
   });
   const values = [...svg.matchAll(/<text[^>]+>([^<]+)<\/text>/g)]
     .map(match => match[1].trim());
   assert.deepEqual(values, [
     "GitHub-Statistiken", "41", "Repos", "7", "Stars", "0", "Forks",
-    "12", "Followers", "2", "Following",
+    "Letzte 365 Tage", "1234", "Commits", "27", "Pull Requests",
   ]);
 });
 

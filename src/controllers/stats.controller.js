@@ -1,6 +1,7 @@
 import {
   getUser,
   getRepos,
+  getPublicActivity,
   GitHubRateLimitError,
 } from "../services/github.service.js";
 
@@ -35,12 +36,14 @@ export const getStats = async (req, res) => {
 
   try {
     const user = await getUser(username);
-    const repos = await getRepos(username);
+    const [repos, activity] = await Promise.all([
+      getRepos(username),
+      getPublicActivity(username),
+    ]);
 
     const stats = {
       repoCount: Number(user.public_repos) || 0,
-      followers: Number(user.followers) || 0,
-      following: Number(user.following) || 0,
+      ...activity,
 
       stars: repos.reduce(
         (sum, repo) =>

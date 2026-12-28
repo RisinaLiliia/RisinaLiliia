@@ -1,5 +1,6 @@
 import fetch from "node-fetch";
 import dotenv from "dotenv";
+import { activityQueries, completeCount } from "../shared/activity.js";
 
 dotenv.config();
 
@@ -126,4 +127,20 @@ export async function getRepoLanguages(username, repoName) {
   if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
 
   return res.json();
+}
+
+async function searchCount(endpoint, query) {
+  const params = new URLSearchParams({ q: query, per_page: "1" });
+  const res = await githubFetch(`${GH_BASE}/search/${endpoint}?${params}`);
+  if (!res.ok) throw new Error(`GitHub search error: ${res.status}`);
+  return completeCount(await res.json());
+}
+
+export async function getPublicActivity(username) {
+  const queries = activityQueries(username);
+  const [commits, pullRequests] = await Promise.all([
+    searchCount("commits", queries.commits),
+    searchCount("issues", queries.pullRequests),
+  ]);
+  return { commits, pullRequests };
 }
