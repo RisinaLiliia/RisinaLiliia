@@ -30,12 +30,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: npm run profile:cards
-      - name: Publish both cards and the date together
+      - name: Publish changed cards and their README links
         run: |
           git add -- README.md assets/profile/stats.svg assets/profile/top-langs.svg
           git diff --cached --check
           if git diff --cached --quiet; then
-            echo "Both cards and the date are up to date."
+            echo "Both cards are up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"

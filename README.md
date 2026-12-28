@@ -73,8 +73,7 @@ GitHub Actions aktualisiert beide Grafiken täglich. Meine API berechnet die Spr
   <picture>
     <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg?v=9f5784189f13" width="100%">
     <img src="assets/profile/top-langs.svg?v=9f5784189f13" width="49%" alt="Sprachanteile nach Codeumfang in meinen öffentlichen Repositories">
-  </picture><br>
-  <sub>Stand <!-- cards-date -->28.12.2026 · Node.js und Express · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode&nbsp;↗</a></sub>
+  </picture>
 </p>
 
 ---
