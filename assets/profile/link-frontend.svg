@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="26" viewBox="0 0 59 26">
+  <title>Frontend</title>
+  <style>
+    svg {color: #783f4a}
+    @media (prefers-color-scheme: dark) {svg {color: #eac1bf}}
+    text {font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif}
+  </style>
+  <text x="1" y="18" fill="currentColor" textLength="57" lengthAdjust="spacingAndGlyphs">Frontend</text>
+  <path d="M0 21.5H59" stroke="currentColor" stroke-opacity=".42"/>
+</svg>

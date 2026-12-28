@@ -3,14 +3,15 @@
     <source media="(max-width: 1099px)" srcset="assets/profile/liliia-risina-mobile.svg" width="100%">
     <img align="left" src="assets/profile/liliia-risina.svg" width="446" alt="Liliia Risina · Junior Full-Stack-Entwicklerin">
   </picture>
-  <strong>Kontakt</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/liliiarisina/">LinkedIn&nbsp;↗</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:liliia.risina@gmail.com">E-Mail&nbsp;↗</a>
+  <a href="https://www.linkedin.com/in/liliiarisina/"><img src="assets/profile/link-linkedin.svg" alt="LinkedIn" width="56" align="top"></a>&emsp;&nbsp;
+  <a href="mailto:liliia.risina@gmail.com"><img src="assets/profile/link-email.svg" alt="E-Mail" width="43" align="top"></a>
   <br clear="all">
 </p>
 
 <p>
   <picture>
     <source media="(max-width: 959px)" srcset="assets/profile/focus-mobile.svg" width="100%">
-    <img src="assets/profile/focus.svg" width="574" alt="KI-gestützte Softwareentwicklung · Webanwendungen · Technische Umsetzung">
+    <img src="assets/profile/focus.svg" width="574" align="top" alt="KI-gestützte Softwareentwicklung · Webanwendungen · Technische Umsetzung">
   </picture>
 </p>
 
@@ -34,9 +35,12 @@ KI ist ein fester Bestandteil meines Arbeitsalltags. Ich plane die technische Um
 
 Ein Marktplatz für lokale Dienstleistungen. Ich plane und teste den Weg von der Anfrage über Angebotsvergleich und Chat bis zum Vertrag.
 
-[Live-Demo ↗](https://frontend-de-ci-zhen.vercel.app/) &nbsp; · &nbsp; [Frontend](https://github.com/RisinaLiliia/frontend-De-ciZhen) &nbsp; · &nbsp; [Backend](https://github.com/RisinaLiliia/Backend-De-ciZhen)
-
-<sub>Vorschau der neuen Startseite · In Entwicklung</sub>
+<p>
+  <a href="https://frontend-de-ci-zhen.vercel.app/"><img src="assets/profile/link-live-demo.svg" alt="Live-Demo ↗" width="84" align="top"></a>&emsp;
+  <a href="https://github.com/RisinaLiliia/frontend-De-ciZhen"><img src="assets/profile/link-frontend.svg" alt="Frontend" width="59" align="top"></a>&emsp;
+  <a href="https://github.com/RisinaLiliia/Backend-De-ciZhen"><img src="assets/profile/link-backend.svg" alt="Backend" width="55" align="top"></a><br>
+  <sub>Vorschau der neuen Startseite · In Entwicklung</sub>
+</p>
 
 <details>
 <summary>Architektur und Tests</summary>
@@ -57,7 +61,7 @@ TypeScript und OpenAPI für die Schnittstellen, Vitest und Testing Library für 
 
 Die API erstellt diese Grafiken aus öffentlichen GitHub-Daten. Sie prüft Benutzernamen, begrenzt parallele Anfragen, meldet erreichte GitHub-Limits und speichert die Ergebnisse fünf Minuten im Cache.
 
-<p align="center">
+<p>
   <picture>
     <source media="(max-width: 760px)" srcset="assets/profile/stats.svg" width="100%">
     <img src="assets/profile/stats.svg" width="49%" alt="GitHub-Statistiken von RisinaLiliia">
@@ -65,10 +69,9 @@ Die API erstellt diese Grafiken aus öffentlichen GitHub-Daten. Sie prüft Benut
   <picture>
     <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg" width="100%">
     <img src="assets/profile/top-langs.svg" width="49%" alt="Sprachanteile nach Codeumfang in meinen öffentlichen Repositories">
-  </picture>
+  </picture><br>
+  <sub>Stand <!-- cards-date -->28.12.2026 · Node.js und Express · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode&nbsp;↗</a></sub>
 </p>
-
-<sub>Stand <!-- cards-date -->28.12.2026 · Node.js und Express · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode&nbsp;↗</a></sub>
 
 ---
 

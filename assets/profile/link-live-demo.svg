@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="26" viewBox="0 0 84 26">
+  <title>Live-Demo ↗</title>
+  <style>
+    svg {color: #783f4a}
+    @media (prefers-color-scheme: dark) {svg {color: #eac1bf}}
+    text {font: 600 14px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif}
+  </style>
+  <text x="1" y="18" fill="currentColor" textLength="68" lengthAdjust="spacingAndGlyphs">Live-Demo</text>
+  <path d="M75 16L82 9M75.5 9H82V15.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+  <path d="M0 21.5H84" stroke="currentColor" stroke-opacity=".42"/>
+</svg>
