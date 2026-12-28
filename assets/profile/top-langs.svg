@@ -16,22 +16,22 @@
   </style>
   <rect x="1" y="1" width="598" height="370" rx="14" class="card"/>
   <text x="36" y="62" class="title">Meistverwendete Sprachen</text>
-  <rect x="36.0000" y="89" width="411.9025" height="10" fill="#834c56"/>
-  <rect x="447.9025" y="89" width="73.5216" height="10" fill="#ac8082"/>
-  <rect x="521.4241" y="89" width="32.2371" height="10" fill="#657879"/>
-  <rect x="553.6611" y="89" width="10.0148" height="10" fill="#a29381"/>
-  <rect x="563.6759" y="89" width="0.2821" height="10" fill="#887888"/>
-  <rect x="563.9580" y="89" width="0.0420" height="10" fill="#c7bbb0"/>
+  <rect x="36.0000" y="89" width="127.5648" height="10" fill="#834c56"/>
+  <rect x="163.5648" y="89" width="111.3024" height="10" fill="#ac8082"/>
+  <rect x="274.8672" y="89" width="96.8880" height="10" fill="#657879"/>
+  <rect x="371.7552" y="89" width="90.3936" height="10" fill="#a29381"/>
+  <rect x="462.1488" y="89" width="35.5872" height="10" fill="#887888"/>
+  <rect x="497.7360" y="89" width="66.2640" height="10" fill="#c7bbb0"/>
   <circle cx="43" cy="137" r="6.5" fill="#834c56"/>
-  <text x="64" y="144">TypeScript<tspan x="564" text-anchor="end" class="percent">78,01 %</tspan></text>
+  <text x="64" y="144">HTML<tspan x="564" text-anchor="end" class="percent">24,16 %</tspan></text>
   <circle cx="43" cy="176" r="6.5" fill="#ac8082"/>
-  <text x="64" y="183">CSS<tspan x="564" text-anchor="end" class="percent">13,92 %</tspan></text>
+  <text x="64" y="183">Python<tspan x="564" text-anchor="end" class="percent">21,08 %</tspan></text>
   <circle cx="43" cy="215" r="6.5" fill="#657879"/>
-  <text x="64" y="222">JavaScript<tspan x="564" text-anchor="end" class="percent">6,11 %</tspan></text>
+  <text x="64" y="222">PHP<tspan x="564" text-anchor="end" class="percent">18,35 %</tspan></text>
   <circle cx="43" cy="254" r="6.5" fill="#a29381"/>
-  <text x="64" y="261">HTML<tspan x="564" text-anchor="end" class="percent">1,90 %</tspan></text>
+  <text x="64" y="261">TypeScript<tspan x="564" text-anchor="end" class="percent">17,12 %</tspan></text>
   <circle cx="43" cy="293" r="6.5" fill="#887888"/>
-  <text x="64" y="300">SCSS<tspan x="564" text-anchor="end" class="percent">0,05 %</tspan></text>
+  <text x="64" y="300">Java<tspan x="564" text-anchor="end" class="percent">6,74 %</tspan></text>
   <circle cx="43" cy="332" r="6.5" fill="#c7bbb0"/>
-  <text x="64" y="339">Dockerfile<tspan x="564" text-anchor="end" class="percent">0,01 %</tspan></text>
+  <text x="64" y="339">Weitere<tspan x="564" text-anchor="end" class="percent">12,55 %</tspan></text>
 </svg>

@@ -5,6 +5,11 @@ on:
     - cron: '17 6 * * *'
       timezone: Europe/Berlin
   workflow_dispatch:
+    inputs:
+      language_shares:
+        description: "Optional JSON of aggregated language percentages only"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -26,8 +31,9 @@ jobs:
           package-manager-cache: false
       - run: npm ci --omit=dev --ignore-scripts --no-audit --no-fund
       - run: npm test
-      - name: Generate both SVGs from the GitHub API
+      - name: Refresh public counters and apply any new language percentages
         env:
+          LANGUAGE_SHARES: ${{ inputs.language_shares }}
           GH_TOKEN: ${{ github.token }}
         run: npm run profile:cards
       - name: Publish changed cards and their README links
@@ -35,7 +41,7 @@ jobs:
           git add -- README.md assets/profile/stats.svg assets/profile/top-langs.svg
           git diff --cached --check
           if git diff --cached --quiet; then
-            echo "Both cards are up to date."
+            echo "No profile changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"

@@ -19,18 +19,24 @@ const safeNumber = (value) => {
 };
 
 export const generateLangsSVG = (langs) => {
-  const { width, height } = cardSize;
-  const barWidth = width - 2 * inset;
   const all = (Array.isArray(langs) ? langs : [])
-    .map(([name, bytes]) => [escapeXml(name), safeNumber(bytes)])
+    .map(([name, bytes]) => [name, safeNumber(bytes)])
     .filter(([, bytes]) => bytes > 0)
     .sort((a, b) => b[1] - a[1]);
   const sum = entries => entries.reduce((n, [, bytes]) => n + bytes, 0);
-  const total = sum(all);
   const shown = all.length > 6
     ? [...all.slice(0, 5), ["Weitere", sum(all.slice(5))]]
     : all;
 
+  return renderLanguageCard(shown);
+};
+
+// Pre-aggregated percentages retain their supplied order, with "Weitere" last.
+export function renderLanguageCard(rowsToShow) {
+  const { width, height } = cardSize;
+  const barWidth = width - 2 * inset;
+  const shown = rowsToShow.map(([name, value]) => [escapeXml(name), value]);
+  const total = shown.reduce((sum, [, value]) => sum + value, 0);
   let offset = inset;
   const barSegments = shown.map(([, bytes], i) => {
     const size = barWidth * bytes / total;
@@ -52,4 +58,4 @@ export const generateLangsSVG = (langs) => {
   }).join("\n  ");
 
   return renderCard("Meistverwendete Sprachen", `${barSegments}\n  ${rows}`);
-};
+}

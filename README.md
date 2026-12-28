@@ -63,7 +63,7 @@ TypeScript und OpenAPI für die Schnittstellen, Vitest und Testing Library für 
 
 ### GitHub Stats API
 
-GitHub Actions aktualisiert beide Grafiken täglich. Meine API berechnet die Sprachanteile für meine öffentlichen Repositories anhand der Codegröße in Bytes.
+Die Kennzahlen beziehen sich auf mein öffentliches Profil. Die Sprachanteile basieren auf dem Codeumfang aller mir zugänglichen Repositories, einschließlich privater und gemeinsamer Projekte.
 
 <p>
   <picture>
@@ -71,8 +71,8 @@ GitHub Actions aktualisiert beide Grafiken täglich. Meine API berechnet die Spr
     <img src="assets/profile/stats.svg?v=d4c9b8c50deb" width="49%" alt="GitHub-Statistiken von RisinaLiliia">
   </picture>
   <picture>
-    <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg?v=9f5784189f13" width="100%">
-    <img src="assets/profile/top-langs.svg?v=9f5784189f13" width="49%" alt="Sprachanteile nach Codeumfang in meinen öffentlichen Repositories">
+    <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg?v=b8a402641b35" width="100%">
+    <img src="assets/profile/top-langs.svg?v=b8a402641b35" width="49%" alt="Sprachanteile nach Codeumfang in öffentlichen und privaten Repositories">
   </picture>
 </p>
 
