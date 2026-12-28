@@ -1,53 +1,69 @@
-# 👋 Hallo, ich bin **Liliia!**
+<p align="right">
+  <img align="left" src="assets/profile/monogram.svg" width="46" alt="">
+  <a href="https://www.linkedin.com/in/liliiarisina/">LinkedIn</a> &nbsp; &nbsp;
+  <a href="mailto:liliia.risina@gmail.com">E-Mail</a>
+</p>
 
-### Junior Full-Stack-Entwicklerin • JavaScript • React • Next.js • TypeScript • Node.js • Angular
+# <img src="assets/profile/liliia-risina.svg" width="420" alt="Liliia Risina – Full-Stack-Entwicklerin">
 
+Ich arbeite mit **TypeScript** an Frontend und Backend. Für meinen Marktplatz [De’ciZhen](https://frontend-de-ci-zhen.vercel.app/) gestalte ich die Oberfläche, entwickle die API und teste die Abläufe im Browser.
 
-Willkommen auf meinem Profil!  
+## Tech Stack
 
-Ich bin eine detailorientierte Entwicklerin, die Freude daran hat, moderne, klare und benutzerfreundliche Webanwendungen zu bauen. Ich liebe sauberen Code, klare Strukturen und stetiges Lernen – genau das motiviert mich jeden Tag.
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/profile/stack-mobile.svg" width="440">
+  <img src="assets/profile/stack.svg" alt="Frontend mit JavaScript, TypeScript, React, Next.js, Angular, HTML, SCSS und Tailwind CSS. Backend mit Node.js, NestJS, Express, REST API und Socket.IO. Datenbanken MongoDB und Redis. Testing mit Vitest, Testing Library, Playwright und ESLint. Tools und Deployment mit Git, GitHub, Postman, Swagger, Figma, Vercel und Render.">
+</picture>
 
+## Ausgewählte Projekte
+
+<picture>
+  <source media="(max-width: 760px)" srcset="assets/profile/decizhen-preview.jpg" width="100%">
+  <img align="right" width="49%" vspace="10" src="assets/profile/decizhen-preview.jpg" alt="De’ciZhen – Neue Startseite mit Dienstleistungssuche und Workspace-Vorschau">
+</picture>
+
+### De’ciZhen
+
+Wer eine Dienstleistung vor Ort sucht, stellt eine Anfrage, vergleicht Angebote und klärt Fragen im Chat. Den Vertrag schließen beide Seiten direkt auf der Plattform ab.
+
+**[Live-Demo ↗](https://frontend-de-ci-zhen.vercel.app/)** &nbsp; · &nbsp; [Frontend](https://github.com/RisinaLiliia/frontend-De-ciZhen) &nbsp; · &nbsp; [Backend](https://github.com/RisinaLiliia/Backend-De-ciZhen)
+
+<sub>Vorschau der neuen Startseite · In Entwicklung</sub>
+
+<details>
+<summary>Architektur und Tests</summary>
+
+```mermaid
+flowchart LR
+  UI["Next.js · React"] <-->|REST · Anfragen und Angebote| API["NestJS"]
+  UI <-->|Socket.IO · Chat| API
+  API <-->|Aufträge und Verträge| DB[(MongoDB)]
+  API <-->|Sitzungen und Cache| Cache[(Redis)]
+```
+
+Im Frontend nutze ich TanStack Query und Zustand. Die Schnittstellen dokumentiere ich mit OpenAPI. Komponenten teste ich mit Vitest und Testing Library, komplette Abläufe im Browser mit Playwright.
+
+</details>
+
+### GitHub Stats API
+
+Meine API erstellt aus öffentlichen GitHub-Daten SVGs und hält sie fünf Minuten im Cache. Sie prüft Benutzernamen, begrenzt parallele Anfragen und meldet, wenn das GitHub-Limit erreicht ist.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 760px)" srcset="assets/profile/stats.svg" width="100%">
+    <img src="assets/profile/stats.svg" width="49%" vspace="3" alt="GitHub-Statistiken von RisinaLiliia">
+  </picture>
+  <picture>
+    <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg" width="100%">
+    <img src="assets/profile/top-langs.svg" width="49%" vspace="3" alt="Sprachanteile nach Codeumfang in meinen öffentlichen Repositories">
+  </picture>
+</p>
+
+<sub>Node.js · Express · Stand <!-- cards-date -->28.12.2026 · <a href="https://github.com/RisinaLiliia/RisinaLiliia/tree/main/src">Quellcode ↗</a></sub>
 
 ---
 
-🚀 Tech Stack
+*Ich freue mich auf den Austausch über Webentwicklung.*
 
-
-<div align="center"> <table> <tr valign="top"> <td align="center" width="33%"> <h4>Frontend</h4> <br/> <img src="https://img.shields.io/badge/JavaScript-111?style=for-the-badge&logo=javascript" /> <img src="https://img.shields.io/badge/TypeScript-111?style=for-the-badge&logo=typescript" /> <img src="https://img.shields.io/badge/Angular-111?style=for-the-badge&logo=angular" /> <br/> <img src="https://img.shields.io/badge/React-111?style=for-the-badge&logo=react" /> <img src="https://img.shields.io/badge/Next.js-111?style=for-the-badge&logo=next.js" /> <br/> <img src="https://img.shields.io/badge/HTML-111?style=for-the-badge&logo=html5" /> <img src="https://img.shields.io/badge/CSS-111?style=for-the-badge&logo=css3" /> <img src="https://img.shields.io/badge/SCSS-111?style=for-the-badge&logo=sass" /> </td> <td align="center" width="33%"> <h4>Backend & Datenbanken</h4> <br/> <img src="https://img.shields.io/badge/Node.js-111?style=for-the-badge&logo=node.js" /> <img src="https://img.shields.io/badge/Express-111?style=for-the-badge&logo=express" /> <br/> <img src="https://img.shields.io/badge/MongoDB-111?style=for-the-badge&logo=mongodb" /> </td> <td align="center" width="33%"> <h4>Tools & Sonstiges</h4> <br/> <img src="https://img.shields.io/badge/Postman-111?style=for-the-badge&logo=postman" /> <img src="https://img.shields.io/badge/Figma-111?style=for-the-badge&logo=figma" /> <br/> <img src="https://img.shields.io/badge/Vercel-111?style=for-the-badge&logo=vercel" /> <img src="https://img.shields.io/badge/Render-111?style=for-the-badge&logo=render" /> <br/> <img src="https://img.shields.io/badge/VS%20Code-111?style=for-the-badge&logo=visualstudiocode" /> <img src="https://img.shields.io/badge/GitHub-111?style=for-the-badge&logo=github" /> </td> </tr> </table> </div>
-
-
-
-Derzeit vertiefe ich meine Full-Stack-Entwicklungskenntnisse durch die Entwicklung meines eigenen Projekts De’ciZhen – einer Marketplace-Plattform, die ich eigenständig von Frontend bis Backend entwickle.
-
-**Tech Stack:**  
-TypeScript · Next.js · React · Node.js · NestJS · MongoDB · Redis
-
-🔗 **Live Demo:** https://frontend-de-ci-zhen.vercel.app/  
-🔗 **Frontend:** https://github.com/RisinaLiliia/frontend-De-ciZhen  
-🔗 **Backend:** https://github.com/RisinaLiliia/Backend-De-ciZhen  
-
----
-
-<div align="center">
-  <img src="https://risinaliliia.onrender.com/api/stats?username=RisinaLiliia" height="220" />
-  <img src="https://risinaliliia.onrender.com/api/top-langs?username=RisinaLiliia" height="220" />
-</div>
-
-<div align="center">
-
-</div>
-
----
-
-📬 Kontakt
-
-
-📧 **E-Mail:** liliia.risina@gmail.com
-🔗 **LinkedIn:** https://www.linkedin.com/in/liliiarisina  
-
-
-Danke fürs Vorbeischauen – schreib mir gern, wenn du dich vernetzen möchtest! 😊
-
-
-
-
+[E-Mail](mailto:liliia.risina@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/liliiarisina/)

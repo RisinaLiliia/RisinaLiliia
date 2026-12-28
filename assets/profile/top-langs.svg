@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="372"
+  viewBox="0 0 600 372" role="img" aria-label="Meistverwendete Sprachen">
+  <style>
+    text { font: 22px -apple-system, "Segoe UI", Arial, sans-serif; fill: #4f4c4a; }
+    .card { fill: #fff; }
+    .card, .rule { stroke: #e5e0dc; stroke-width: 1.5; }
+    .title { font: 33px Georgia, "Times New Roman", serif; fill: #242323; }
+    .value, .percent { fill: #73434a; font-variant-numeric: tabular-nums; }
+    .value { font-size: 46px; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #d1ccc7; }
+      .card { fill: #171819; }
+      .card, .rule { stroke: #443e3d; }
+      .title { fill: #f2ede8; }
+      .value, .percent { fill: #e2bfc1; }
+    }
+  </style>
+  <rect x="1" y="1" width="598" height="370" rx="14" class="card"/>
+  <text x="36" y="62" class="title">Meistverwendete Sprachen</text>
+  <rect x="36.0000" y="89" width="411.9025" height="10" fill="#834c56"/>
+  <rect x="447.9025" y="89" width="73.5216" height="10" fill="#ac8082"/>
+  <rect x="521.4241" y="89" width="32.2371" height="10" fill="#657879"/>
+  <rect x="553.6611" y="89" width="10.0148" height="10" fill="#a29381"/>
+  <rect x="563.6759" y="89" width="0.2821" height="10" fill="#887888"/>
+  <rect x="563.9580" y="89" width="0.0420" height="10" fill="#c7bbb0"/>
+  <circle cx="43" cy="137" r="6.5" fill="#834c56"/>
+  <text x="64" y="144">TypeScript<tspan x="564" text-anchor="end" class="percent">78,01 %</tspan></text>
+  <circle cx="43" cy="176" r="6.5" fill="#ac8082"/>
+  <text x="64" y="183">CSS<tspan x="564" text-anchor="end" class="percent">13,92 %</tspan></text>
+  <circle cx="43" cy="215" r="6.5" fill="#657879"/>
+  <text x="64" y="222">JavaScript<tspan x="564" text-anchor="end" class="percent">6,11 %</tspan></text>
+  <circle cx="43" cy="254" r="6.5" fill="#a29381"/>
+  <text x="64" y="261">HTML<tspan x="564" text-anchor="end" class="percent">1,90 %</tspan></text>
+  <circle cx="43" cy="293" r="6.5" fill="#887888"/>
+  <text x="64" y="300">SCSS<tspan x="564" text-anchor="end" class="percent">0,05 %</tspan></text>
+  <circle cx="43" cy="332" r="6.5" fill="#c7bbb0"/>
+  <text x="64" y="339">Dockerfile<tspan x="564" text-anchor="end" class="percent">0,01 %</tspan></text>
+</svg>

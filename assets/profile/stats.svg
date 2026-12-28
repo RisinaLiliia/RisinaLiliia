@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="372"
+  viewBox="0 0 600 372" role="img" aria-label="GitHub-Statistiken">
+  <style>
+    text { font: 22px -apple-system, "Segoe UI", Arial, sans-serif; fill: #4f4c4a; }
+    .card { fill: #fff; }
+    .card, .rule { stroke: #e5e0dc; stroke-width: 1.5; }
+    .title { font: 33px Georgia, "Times New Roman", serif; fill: #242323; }
+    .value, .percent { fill: #73434a; font-variant-numeric: tabular-nums; }
+    .value { font-size: 46px; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #d1ccc7; }
+      .card { fill: #171819; }
+      .card, .rule { stroke: #443e3d; }
+      .title { fill: #f2ede8; }
+      .value, .percent { fill: #e2bfc1; }
+    }
+  </style>
+  <rect x="1" y="1" width="598" height="370" rx="14" class="card"/>
+  <text x="36" y="62" class="title">GitHub-Statistiken</text>
+  <path class="rule" d="M36 94h528 M36 226h528"/>
+  <g text-anchor="middle">
+    <text x="124" y="163" class="value">41</text>
+    <text x="124" y="199">Repos</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="300" y="163" class="value">7</text>
+    <text x="300" y="199">Stars</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="476" y="163" class="value">0</text>
+    <text x="476" y="199">Forks</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="168" y="287" class="value">0</text>
+    <text x="168" y="323">Followers</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="432" y="287" class="value">2</text>
+    <text x="432" y="323">Following</text>
+  </g>
+</svg>

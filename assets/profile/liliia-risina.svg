@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="136" viewBox="0 0 440 136" role="img" aria-labelledby="title">
+  <title id="title">Liliia Risina · Full-Stack-Entwicklerin</title>
+  <style>
+    text {font-family: Georgia, 'Times New Roman', serif; fill:#242323}
+    .role {font-style:italic; fill:#73434a}
+    @media (prefers-color-scheme:dark) {
+      text {fill:#f2ede8}
+      .role {fill:#dcb4b5}
+    }
+  </style>
+  <text x="0" y="71" font-size="78" letter-spacing="-2.6">Liliia Risina</text>
+  <text class="role" x="2" y="122" font-size="29" letter-spacing="-.5">Full-Stack-Entwicklerin</text>
+</svg>
