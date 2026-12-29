@@ -67,8 +67,8 @@ Die Kennzahlen beziehen sich auf mein öffentliches Profil. Die Sprachanteile ba
 
 <p>
   <picture>
-    <source media="(max-width: 760px)" srcset="assets/profile/stats.svg?v=59e0d812b63a" width="100%">
-    <img src="assets/profile/stats.svg?v=59e0d812b63a" width="49%" alt="GitHub-Statistiken von RisinaLiliia – öffentliche Repositories, Stars, Forks sowie öffentliche Commits und erstellte Pull Requests der letzten 365 Tage">
+    <source media="(max-width: 760px)" srcset="assets/profile/stats.svg?v=7ad5d5a4294d" width="100%">
+    <img src="assets/profile/stats.svg?v=7ad5d5a4294d" width="49%" alt="GitHub-Statistiken von RisinaLiliia – öffentliche Repositories, Stars, Forks sowie öffentliche Commits und erstellte Pull Requests der letzten 365 Tage">
   </picture>
   <picture>
     <source media="(max-width: 760px)" srcset="assets/profile/top-langs.svg?v=6b5e3b76d565" width="100%">
