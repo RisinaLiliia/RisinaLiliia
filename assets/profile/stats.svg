@@ -38,11 +38,11 @@
   </g>
   <text x="300" y="235" text-anchor="middle">Letzte 365 Tage</text>
   <g text-anchor="middle">
-    <text x="168" y="297" class="value">1175</text>
+    <text x="168" y="297" class="value">1230</text>
     <text x="168" y="333">Commits</text>
   </g>
   <g text-anchor="middle">
-    <text x="432" y="297" class="value">322</text>
+    <text x="432" y="297" class="value">325</text>
     <text x="432" y="333">Pull Requests</text>
   </g>
 </svg>
